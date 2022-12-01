@@ -1,0 +1,1 @@
+This code execute the games and save the results in files in the folder "matches"
